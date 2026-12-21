@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Felipe Reis | Data &amp; Analytics Engineer Portfolio</title>
-<meta name="description" content="Data and analytics engineer in Brisbane working with Microsoft Fabric, Databricks, SQL and Power BI.">
-<meta property="og:title" content="Felipe Reis | Data &amp; Analytics Engineer Portfolio">
-<meta property="og:description" content="Microsoft Fabric, Databricks, SQL and Power BI. Based in Brisbane.">
+<title>Felipe Reis | Data Engineer in Brisbane</title>
+<meta name="description" content="Data engineer in Brisbane. I build daily data pipelines with Databricks, Microsoft Fabric, Airflow, Python and SQL.">
+<meta property="og:title" content="Felipe Reis | Data Engineer in Brisbane">
+<meta property="og:description" content="Daily data pipelines with Databricks, Microsoft Fabric, Airflow, Python and SQL.">
 <style>
 :root{--page:#fff;--ink:#000;--soft:#555;--mist:#f2f2f2;--line:#ccc;--a1:#000;--a2:#8a8a8a;--a3:#d0d0d0;--btn:#000;--onbtn:#fff;--c1:#000;--f1:#fff;--c2:#fff;--f2:#000;--c3:#dcdcdc;--f3:#000;--c4:#444;--f4:#fff;--foot:#000;--onfoot:#fff}
 *{box-sizing:border-box;margin:0}
@@ -42,6 +42,10 @@ nav a:hover{text-decoration:underline}
 .button{background:var(--btn);color:var(--onbtn);text-decoration:none;padding:.8rem 1.6rem;border-radius:2rem}
 .button:hover{filter:brightness(1.15)}
 
+.facts{background:var(--foot);color:var(--onfoot);padding:2.25rem 0}
+.facts dl{display:grid;gap:1.25rem 2rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.facts dt{font-weight:750;font-size:1.2rem;font-stretch:110%}
+.facts dd{margin:.15rem 0 0}
 section{padding:6rem 0}
 .mist{background:var(--mist)}
 .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
@@ -76,6 +80,7 @@ section{padding:6rem 0}
 .skills p{font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.3;font-weight:600;font-stretch:108%;max-width:none;text-wrap:balance}
 .timeline li{padding:1.25rem 0;border-top:1px solid var(--line);display:grid;gap:.15rem}
 .timeline span{color:var(--soft)}
+.timeline p{margin-top:.35rem}
 footer{background:var(--foot);color:var(--onfoot);padding:6rem 0}
 footer .reach{font-size:clamp(1.25rem,4vw,2.6rem);font-weight:700;font-stretch:112%;letter-spacing:-.02em;margin-bottom:1.75rem;overflow-wrap:anywhere;max-width:none}
 footer p{font-size:1.25rem}
@@ -90,7 +95,7 @@ footer p{font-size:1.25rem}
 </head>
 <body>
 <nav class="wrap" aria-label="Main"><ul>
- <li><a href="#projects">Projects</a></li><li><a href="#care">How I work</a></li><li><a href="#skills">Skills</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#contact">Contact</a></li>
+ <li><a href="#projects">Projects</a></li><li><a href="#care">How I work</a></li><li><a href="#skills">Skills</a></li><li><a href="#timeline">Experience</a></li><li><a href="#contact">Contact</a></li>
 </ul></nav>
 
 <header class="wrap intro">
@@ -104,12 +109,19 @@ footer p{font-size:1.25rem}
  </div>
  <div>
   <h1>Felipe Reis</h1>
-  <p class="role">Data &amp; Analytics Engineer in Brisbane</p>
-  <p class="bio">I build data pipelines and analytics-ready models that business teams trust. Most recently I helped move the analytics platform at Cyrela, a property developer in São Paulo, from Microsoft Fabric to Databricks.</p>
-  <p class="bio">Available now for contract, fixed-term and temp roles. Australian work rights until May 2028.</p>
+  <p class="role">Data Engineer in Brisbane</p>
+  <p class="bio">I build the pipelines that collect data from company systems, clean it, check it and deliver it every day, ready to use. I work mainly with Databricks, Microsoft Fabric, Airflow, Python and SQL.</p>
+  <p class="bio">Most recently I helped move the data platform at Cyrela, a property developer in São Paulo, from Fabric to Databricks.</p>
   <div class="links"><a class="button" href="#projects">See my projects</a><a href="https://www.linkedin.com/in/felipe-reis-a09486126">LinkedIn</a><a href="https://github.com/flpfelipe97">GitHub</a></div>
  </div>
 </header>
+
+<div class="facts"><div class="wrap"><dl>
+ <div><dt>Databricks</dt><dd>1.5 years, in production</dd></div>
+ <div><dt>Microsoft Fabric</dt><dd>Since its 2023 launch</dd></div>
+ <div><dt>Open to</dt><dd>Contract and permanent roles, available now</dd></div>
+ <div><dt>Work rights</dt><dd>Australia, until May 2028</dd></div>
+</dl></div></div>
 
 <section class="mist" id="projects"><div class="wrap">
  <h2>Projects</h2>
@@ -118,11 +130,11 @@ footer p{font-size:1.25rem}
 </div></section>
 
 <section id="care"><div class="wrap">
- <h2>How I look after data</h2>
+ <h2>How I build pipelines</h2>
  <ul class="care">
-  <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 33c5 3 9 8 13 14C28 32 38 20 53 11"/><path d="M7 14c8-2 15 1 22-1"/></svg><div><h4>I check it before it ships</h4><p>I build checks that reconcile source systems with the final tables, so differences show up before a report does.</p></div></li>
+  <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 33c5 3 9 8 13 14C28 32 38 20 53 11"/><path d="M7 14c8-2 15 1 22-1"/></svg><div><h4>I check the data</h4><p>Automatic checks compare the source systems with the final tables, so errors show up before anyone uses the numbers.</p></div></li>
   <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M13 8c11-1 22 0 34 0 1 15-1 29 0 44-12 1-23-1-35 0 1-15 0-29 1-44Z"/><path d="M21 21c6-1 12 1 18 0M21 31c6 1 12-1 18 0M21 41c4-1 7 0 10 0"/></svg><div><h4>I write the rules down</h4><p>I document business rules, transformation logic and data dictionaries, so a number means the same thing to everyone.</p></div></li>
-  <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 27c12-1 24 1 36 0 1 8-1 17 0 25-12 1-24-1-36 0 1-8-1-17 0-25Z"/><path d="M19 27c-2-12 3-19 11-19s13 7 11 19M30 36v8"/></svg><div><h4>I limit who sees what</h4><p>I set up permissions and row-level security on reports used by more than 100 people.</p></div></li>
+  <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M48 24C44 14 34 9 24 12 14 15 9 25 11 35M12 37c4 10 14 14 24 11 9-3 14-12 13-22"/><path d="M4 28l7 8 8-7M56 33l-7-8-8 7"/></svg><div><h4>I plan for failure</h4><p>Pipelines retry on their own and send an alert when something still goes wrong.</p></div></li>
   <li><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 54c1-14-1-27 0-40"/><path d="M30 36C17 37 10 30 9 18c12 0 20 6 21 18ZM30 26c0-11 7-18 20-19 0 12-8 19-20 19Z"/></svg><div><h4>I release in steps</h4><p>Changes go through Git, code review and deployment pipelines from development to production.</p></div></li>
  </ul>
 </div></section>
@@ -131,21 +143,21 @@ footer p{font-size:1.25rem}
  <h2>Skills</h2>
  <ul class="skills">
   <li><h4>Platforms</h4><p>Databricks, Microsoft Fabric, Azure, Azure SQL</p></li>
-  <li><h4>Pipelines</h4><p>Apache Airflow, PySpark, Python, incremental loads</p></li>
-  <li><h4>SQL and modelling</h4><p>T-SQL, stored procedures, star schema, SCD Type 1 and 2</p></li>
-  <li><h4>Reporting</h4><p>Power BI, DAX, Power Query, semantic models</p></li>
-  <li><h4>Delivery</h4><p>Git, Azure DevOps, CI/CD, Agile</p></li>
+  <li><h4>Pipelines</h4><p>Apache Airflow, PySpark, Python, incremental loads, CDC</p></li>
+  <li><h4>SQL and modelling</h4><p>T-SQL, stored procedures, medallion architecture, star schema, SCD Type 1 and 2</p></li>
+  <li><h4>Delivery</h4><p>Git, Azure DevOps, CI/CD, code review, Agile</p></li>
+  <li><h4>Reporting</h4><p>Power BI, DAX, semantic models</p></li>
   <li><h4>Familiar with</h4><p>dbt, Azure Data Factory, Azure Synapse</p></li>
  </ul>
 </div></section>
 
 <section id="timeline"><div class="wrap">
- <h2>Timeline</h2>
+ <h2>Experience</h2>
  <ul class="timeline">
   <li><span>In progress, due Dec 2026</span><div><h4>Postgraduate Diploma in Data Science</h4><span>University of São Paulo (USP)</span></div></li>
-  <li><span>Jan 2023 to Apr 2026</span><div><h4>Senior Data Analyst (Data Engineering and BI)</h4><span>Cyrela, São Paulo</span></div></li>
+  <li><span>Jan 2023 to Apr 2026</span><div><h4>Senior Data Analyst (Data Engineering and BI)</h4><span>Cyrela, São Paulo</span><p>Built and ran 10+ daily Airflow pipelines and helped move the platform from Fabric to Databricks.</p></div></li>
   <li><span>Apr 2022 to Jan 2023</span><div><h4>Data Analyst</h4><span>Allis Field Marketing, São Paulo</span></div></li>
-  <li><span>Jan 2021 to Apr 2022</span><div><h4>Market Intelligence Analyst</h4><span>Pop Trade Marketing, São Paulo</span></div></li>
+  <li><span>Jan 2021 to Apr 2022</span><div><h4>Market Intelligence Analyst</h4><span>Pop Trade Marketing, São Paulo</span><p>Automated daily data preparation with Python and SQL.</p></div></li>
   <li><span>Jan 2018 to Jan 2021</span><div><h4>Data and Systems Analyst Intern</h4><span>GC Aesthetics, São Paulo</span></div></li>
   <li><span>Degree</span><div><h4>Bachelor of Business Administration</h4><span>Universidade Cidade de São Paulo (UNICID)</span></div></li>
   <li><span>Languages</span><div><h4>Portuguese, English and Spanish</h4><span>Native Portuguese, professional English, intermediate Spanish</span></div></li>
@@ -165,11 +177,11 @@ footer p{font-size:1.25rem}
    Optional fields: page, results, demo, caseStudy, code. Leave out any you don't have. */
 const projects = [
   {
-    title: "Moving an analytics platform from Fabric to Databricks",
+    title: "Moving a data platform from Fabric to Databricks",
     place: "Cyrela, São Paulo",
     type: "Data engineering",
-    results: [["Millions", "of records modelled"], ["3", "layers: bronze, silver, gold"]],
-    text: "I took part in the migration, rebuilding pipelines and data models in a medallion lakehouse. I worked between the business and engineering teams, turned business rules into code, and built star schemas that keep history with SCD Type 1 and 2.",
+    results: [["Millions", "of records modelled"], ["3", "layers: raw, cleaned, ready to use"]],
+    text: "The company was changing its data platform. I turned business rules into code, rebuilt pipelines and tables in Databricks, checked the data and released it to production.",
     tools: "Databricks, PySpark, SQL, Microsoft Fabric, Git",
     page: "projects/fabric-to-databricks.html"
   },
@@ -178,32 +190,18 @@ const projects = [
     place: "Cyrela, São Paulo",
     type: "Data engineering",
     results: [["10+", "Airflow pipelines"], ["Daily", "refresh"]],
-    text: "I designed and scheduled pipelines that bring Microsoft Dynamics 365 and operational data together, with checks that reconcile the source systems against the final tables.",
-    tools: "Apache Airflow, PySpark, SQL, Dynamics 365"
+    text: "Customer and sales data sat in separate systems. I designed and scheduled the pipelines that bring it together every day and check it against the source.",
+    tools: "Apache Airflow, PySpark, SQL, Dynamics 365",
+    page: "projects/crm-pipelines.html"
   },
   {
-    title: "Replacing sales spreadsheets",
-    place: "Cyrela, São Paulo",
-    type: "Analytics",
-    results: [["22", "dashboards"], ["100+", "people using them"]],
-    text: "Teams tracked sales by hand. I built reporting on leads, credit analysis, sales by region and customer origin, and it became part of sales meetings for managers and directors across Brazil.",
-    tools: "Power BI, DAX, SQL, row-level security"
-  },
-  {
-    title: "Field performance for Bacardi",
-    place: "Allis Field Marketing, São Paulo",
-    type: "Analytics",
-    results: [["150+", "field representatives"], ["400", "stores, approx."]],
-    text: "I delivered the reporting Bacardi's leadership used to follow promotional teams in shops across Brazil, from cleaning the field data to the final dashboards.",
-    tools: "Power BI, Power Query, Involves"
-  },
-  {
-    title: "Automating daily reports",
+    title: "Automating daily data work",
     place: "Pop Trade Marketing, São Paulo",
     type: "Data engineering",
     results: [["8 hours", "of manual work saved a week, approx."]],
-    text: "I wrote Python scripts to run the daily data preparation and reporting that people had been doing by hand, and tuned the SQL behind it.",
-    tools: "Python, Pandas, SQL, Power Query"
+    text: "People prepared data by hand every day. I wrote Python scripts to do it for them and made the SQL behind it faster.",
+    tools: "Python, Pandas, SQL",
+    page: "projects/python-automation.html"
   }
   /* Example with links:
   ,{

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily pipelines from the CRM | Felipe Reis, Data Engineer</title>
+<meta name="description" content="Airflow pipelines that bring CRM and operational data together every day.">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<!-- NEW PROJECT: copy this file, rename it (small letters and hyphens), change the text,
+     then add page: "projects/your-file.html" to the project in index.html. -->
+<nav class="wrap" aria-label="Main"><a href="../index.html#projects">&larr; All projects</a></nav>
+
+<main>
+<header class="wrap">
+ <h1>Daily pipelines from the CRM</h1>
+ <p class="where">Cyrela, São Paulo. Senior Data Analyst, Jan 2023 to Apr 2026</p>
+ <p class="lead">Customer and sales data sat in separate systems. I built the pipelines that bring it together every day, checked and ready to use.</p>
+</header>
+
+<div class="results"><div class="wrap"><ul>
+ <li><b>10+</b>Airflow pipelines</li>
+ <li><b>Daily</b>refresh</li>
+ <li><b>100+</b>people using the reports they feed</li>
+</ul></div></div>
+
+<section><div class="wrap">
+ <h2>The problem</h2>
+ <div>
+  <p>The company needed customer, sales and operational data in one place. It came from different systems, and the CRM data had no clear structure.</p>
+  <p>Without a reliable daily process, teams depended on spreadsheets filled in by hand.</p>
+ </div>
+</div></section>
+
+<section class="mist"><div class="wrap">
+ <h2>What I did</h2>
+ <ul class="points">
+  <li><h3>Designed the pipelines</h3><p>I planned how data moves from Dynamics 365 and other systems to the final tables.</p></li>
+  <li><h3>Scheduled them</h3><p>I set up daily runs in Apache Airflow, in the right order.</p></li>
+  <li><h3>Built the checks</h3><p>I wrote checks that compare the final tables with the source systems.</p></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap full">
+ <h2>How it works</h2>
+ <div class="wide">
+  <ol class="flow">
+   <li><h3>Sources</h3><p>Dynamics 365 (CRM) and operational data</p></li>
+   <li><h3>Collect</h3><p>New and changed records only</p></li>
+   <li><h3>Transform</h3><p>Clean the data and apply business rules</p></li>
+   <li><h3>Check</h3><p>Compare the result with the source</p></li>
+   <li><h3>Final tables</h3><p>Ready for reports and analysis</p></li>
+  </ol>
+  <p class="bar">Apache Airflow schedules every step, retries failures and sends alerts</p>
+  <p class="note">Simplified diagram drawn for this portfolio. It contains no company data.</p>
+ </div>
+</div></section>
+
+<section class="mist"><div class="wrap">
+ <h2>Key choices</h2>
+ <ul class="points">
+  <li><h3>Recover without help</h3><p>A failed step is retried automatically. If it still fails, an alert goes out.</p></li>
+  <li><h3>Collect only what changed</h3><p>Runs stay smaller because the full history is not loaded again every day.</p></li>
+  <li><h3>Do not trust, compare</h3><p>A pipeline can finish and still be wrong, so the totals are compared with the source.</p></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Result</h2>
+ <div>
+  <p>More than 10 pipelines ran every day. They fed about 22 dashboards used by more than 100 people, which replaced spreadsheets filled in by hand.</p>
+  <p><strong>Tools:</strong> Apache Airflow, PySpark, SQL, Dynamics 365</p>
+ </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+ <a class="button" href="python-automation.html">Next: Automating daily data work</a>
+ <a href="../index.html#projects">All projects</a>
+ <a href="mailto:reisfelipe2009@hotmail.com">Email me</a>
+ <a href="https://www.linkedin.com/in/felipe-reis-a09486126">LinkedIn</a>
+</div></footer>
+</body>
+</html>
