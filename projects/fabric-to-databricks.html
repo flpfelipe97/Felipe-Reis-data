@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving an analytics platform from Fabric to Databricks | Felipe Reis</title>
+<meta name="description" content="How I helped move Cyrela's analytics platform from Microsoft Fabric to Databricks.">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<!-- NEW PROJECT: copy this file, rename it (small letters and hyphens), change the text,
+     then add page: "projects/your-file.html" to the project in index.html. -->
+<nav class="wrap" aria-label="Main"><a href="../index.html#projects">&larr; All projects</a></nav>
+
+<main>
+<header class="wrap">
+ <h1>Moving an analytics platform from Fabric to Databricks</h1>
+ <p class="where">Cyrela, São Paulo. Senior Data Analyst, Jan 2023 to Apr 2026</p>
+ <p class="lead">I helped rebuild a property developer's pipelines and data models in a Databricks lakehouse, and made sure the business rules came across intact.</p>
+</header>
+
+<div class="results"><div class="wrap"><ul>
+ <li><b>Millions</b>of records modelled</li>
+ <li><b>10+</b>Airflow pipelines</li>
+ <li><b>100+</b>people using the reports</li>
+</ul></div></div>
+
+<section><div class="wrap">
+ <h2>The problem</h2>
+ <div>
+  <p>Sales data came out of the CRM without a clear structure. Reporting had grown on Microsoft Fabric, and the platform was moving to Databricks.</p>
+  <p>Managers relied on these numbers, so every rule behind them had to survive the move.</p>
+ </div>
+</div></section>
+
+<section class="mist"><div class="wrap">
+ <h2>My role</h2>
+ <ul class="points">
+  <li><h3>Between business and engineering</h3><p>This was a team migration. I turned business rules into code and explained the data to both sides.</p></li>
+  <li><h3>Building</h3><p>I rebuilt pipelines and data models in PySpark and SQL.</p></li>
+  <li><h3>Checking and releasing</h3><p>I validated the data and deployed changes to production.</p></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap full">
+ <h2>How it works</h2>
+ <div class="wide">
+  <ol class="flow">
+   <li><h3>Sources</h3><p>Dynamics 365 CRM and operational data</p></li>
+   <li><h3>Bronze</h3><p>Data as it arrives</p></li>
+   <li><h3>Silver</h3><p>Cleaned, with business rules applied</p></li>
+   <li><h3>Gold</h3><p>Star schemas ready for reporting</p></li>
+   <li><h3>Power BI</h3><p>Dashboards for sales teams</p></li>
+  </ol>
+  <p class="bar">Apache Airflow schedules the daily runs, with retries and alerts</p>
+  <p class="note">Simplified diagram drawn for this portfolio. It contains no company data.</p>
+ </div>
+</div></section>
+
+<section class="mist"><div class="wrap">
+ <h2>Decisions</h2>
+ <ul class="points">
+  <li><h3>Load only what changed</h3><p>Incremental loads with a watermark and MERGE avoid reprocessing the full history on every run.</p></li>
+  <li><h3>Keep history where it matters</h3><p>SCD Type 2 keeps past versions of a record. Type 1 overwrites when only the current value is needed.</p></li>
+  <li><h3>Reconcile before release</h3><p>Checks compare the source systems with the final tables, so differences show up before a report does.</p></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Result</h2>
+ <div>
+  <p>Sales data moved to three clear layers in Databricks, refreshed daily. The dashboards on top of it, which replaced manual spreadsheets, were used in sales meetings by managers and directors across Brazil.</p>
+  <p><strong>Tools:</strong> Databricks, PySpark, SQL, Apache Airflow, Microsoft Fabric, Power BI, Git</p>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <a class="button" href="../index.html#projects">See all projects</a>
+ <a href="mailto:reisfelipe2009@hotmail.com">Email me</a>
+ <a href="https://www.linkedin.com/in/felipe-reis-a09486126">LinkedIn</a>
+</div></footer>
+</body>
+</html>

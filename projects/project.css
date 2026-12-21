@@ -1,0 +1,45 @@
+/* Shared look for every project page. Edit here and all pages change. */
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../assets/archivo.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;color:#000;background:#fff}
+.wrap{max-width:76rem;margin:0 auto;padding:0 1.5rem}
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2{font-weight:800;font-stretch:125%;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6.4vw,5rem);max-width:17ch}
+h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+h3{font-size:1.25rem;font-weight:700;font-stretch:110%;line-height:1.25}
+p{max-width:62ch}
+ul,ol{list-style:none;padding:0}
+nav.wrap{padding-top:1.5rem;padding-bottom:1rem;font-weight:600}
+nav a{display:inline-block;padding:.4rem 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+header.wrap{padding-top:2.5rem;padding-bottom:4rem}
+.where{margin-top:1.5rem;font-weight:650;font-size:1.15rem}
+.lead{margin-top:1rem;font-size:1.25rem;color:#555}
+.results{background:#000;color:#fff;padding:3rem 0}
+.results ul{display:flex;flex-wrap:wrap;gap:1.75rem 4rem}
+.results b{display:block;font-size:clamp(2.5rem,5vw,4rem);font-weight:800;font-stretch:120%;line-height:1;letter-spacing:-.03em}
+section{padding:4.5rem 0}
+section .wrap{display:grid;gap:1.5rem 4rem}
+section p+p{margin-top:1rem}
+.mist{background:#f2f2f2}
+.points{display:grid;gap:1.75rem}
+.points p{margin-top:.35rem;color:#555}
+.flow{display:grid;gap:2.25rem}
+.flow li{position:relative;background:#fff;border:1.5px solid #000;border-radius:1.25rem;padding:1.25rem}
+.flow li:nth-child(n+2):nth-child(-n+4){background:#000;color:#fff}
+.flow p{margin-top:.35rem;font-size:.98rem;line-height:1.45}
+.flow li+li::before{content:"\2193";position:absolute;left:50%;top:-2.2rem;transform:translateX(-50%);color:#000;font-weight:700;font-size:1.25rem}
+.bar{border:1.5px dashed #000;border-radius:1.25rem;padding:.9rem 1.25rem;margin-top:1.25rem;max-width:none;font-weight:600}
+.note{margin-top:1rem;color:#555;font-size:.95rem}
+.wide{min-width:0}
+footer{background:#000;color:#fff;padding:4rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;font-weight:650}
+.button{background:#fff;color:#000;text-decoration:none;padding:.8rem 1.6rem;border-radius:2rem}
+@media(min-width:56rem){
+ section .wrap{grid-template-columns:15rem 1fr}
+ section .wrap.full{grid-template-columns:1fr}
+ .flow{grid-template-columns:repeat(5,1fr);gap:2rem}
+ .flow li+li::before{content:"\2192";left:-1.75rem;top:50%;transform:translateY(-50%)}
+}
