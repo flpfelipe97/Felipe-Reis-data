@@ -56,6 +56,15 @@ section{padding:6rem 0}
 .results{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-bottom:.75rem}
 .results b{display:block;font-size:clamp(2.75rem,5vw,4rem);font-weight:800;font-stretch:120%;line-height:1;letter-spacing:-.03em}
 .where{margin-top:.35rem}
+.project.opens{position:relative;transition:transform .2s}
+.project.opens:hover{transform:translateY(-4px)}
+.project.opens h3 a{text-decoration:none}
+.project.opens h3 a::after{content:"";position:absolute;inset:0;border-radius:2rem}
+.project.opens h3 a:focus-visible{outline:none}
+.project.opens h3 a:focus-visible::after{outline:3px solid var(--a1);outline-offset:4px}
+.project .links a{position:relative;z-index:1}
+.more{font-weight:700}
+.project.opens:hover .more{text-decoration:underline;text-underline-offset:.22em}
 .tools{margin-top:auto;padding-top:1.1rem;border-top:1.5px solid currentColor;font-weight:600;max-width:none}
 
 .care{display:grid;gap:2.5rem 4rem}
@@ -76,7 +85,7 @@ footer p{font-size:1.25rem}
  .projects,.care{grid-template-columns:1fr 1fr}
  .skills li,.timeline li{grid-template-columns:15rem 1fr;gap:2rem;align-items:baseline}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portrait circle{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portrait circle{animation:none}.project.opens{transition:none}.project.opens:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -151,7 +160,9 @@ footer p{font-size:1.25rem}
 <script>
 /* PROJECTS
    To add a project: copy one block from { to }, paste it at the top of the list and change the text.
-   Optional fields: results, demo, caseStudy, code. Leave out any you don't have. */
+   To open a full page on click: copy projects/fabric-to-databricks.html, rename it,
+   change the text and add its address here as page: "projects/your-file.html".
+   Optional fields: page, results, demo, caseStudy, code. Leave out any you don't have. */
 const projects = [
   {
     title: "Moving an analytics platform from Fabric to Databricks",
@@ -159,7 +170,8 @@ const projects = [
     type: "Data engineering",
     results: [["Millions", "of records modelled"], ["3", "layers: bronze, silver, gold"]],
     text: "I took part in the migration, rebuilding pipelines and data models in a medallion lakehouse. I worked between the business and engineering teams, turned business rules into code, and built star schemas that keep history with SCD Type 1 and 2.",
-    tools: "Databricks, PySpark, SQL, Microsoft Fabric, Git"
+    tools: "Databricks, PySpark, SQL, Microsoft Fabric, Git",
+    page: "projects/fabric-to-databricks.html"
   },
   {
     title: "Daily pipelines from the CRM",
@@ -212,13 +224,16 @@ const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls)
 const list = document.getElementById("project-list"), filters = document.getElementById("filters");
 function show(type) {
   list.replaceChildren(...projects.filter(p => type === "All" || p.type === type).map(p => {
-    const card = el("article", "project");
+    const card = el("article", p.page ? "project opens" : "project");
     if (p.results) { const r = el("div", "results"); p.results.forEach(([n, label]) => { const d = el("div"); d.append(el("b", "", n), el("span", "", label)); r.append(d); }); card.append(r); }
-    const head = el("div"); head.append(el("h3", "", p.title), el("p", "where", p.place));
+    const head = el("div"), title = el("h3", "", p.page ? "" : p.title);
+    if (p.page) { const a = el("a", "", p.title); a.href = p.page; title.append(a); }
+    head.append(title, el("p", "where", p.place));
     card.append(head, el("p", "", p.text), el("p", "tools", p.tools));
     const links = el("div", "links");
     [["demo", "Live demo"], ["caseStudy", "Case study"], ["code", "Code on GitHub"]].forEach(([k, label]) => { if (p[k]) { const a = el("a", "", label); a.href = p[k]; links.append(a); } });
     if (links.children.length) card.append(links);
+    if (p.page) { const more = el("p", "more", "View project \u2192"); more.setAttribute("aria-hidden", "true"); card.append(more); }
     return card;
   }));
   [...filters.children].forEach(b => b.setAttribute("aria-pressed", b.textContent === type));
